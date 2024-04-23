@@ -20,7 +20,7 @@ Prioritise identity
 Add nonsense
 ## Exclusive design Principles
 
-| Design principles | How did i do this? | 
+| Design principles | How did I do this? | 
 | ----------- | ----------- | 
 | **Study situation** | uitleg hier | 
 | **Ignore conventions** | uitleg hier | 
