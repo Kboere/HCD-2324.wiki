@@ -73,7 +73,7 @@ function handleWordSelection(event) {
 - Asking as many as questions as needed helps you to get in the right direction
 - Thinking of thins what could doens't need to work for someone who has a disibillity
 
-## 👨🏻‍🔧 fixes & Feedback?
+## 👨🏻‍🔧 Fixes & Feedback?
 On Thursday we had the test with Nicolette. During this Test i only had been able to test the clicking on 2 point with her beaceus we hadn't had a lot of time the think of anything else.
 
 On Friday we had feedback but had an appointment at the hospital so i couldn't be there.
