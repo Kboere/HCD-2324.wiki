@@ -15,6 +15,7 @@ In the picture underneath you can see my first prototype that I used during the 
 
 <img width="800px" src="https://github.com/Kboere/HCD-2324/assets/112857604/9f5c0a81-6d6f-41be-8402-198dd078c2f7" />
 
+### Part of function to click 2 points in text
 ```JS
 const selectedPoints = [];
 const body = document.body;
