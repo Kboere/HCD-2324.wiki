@@ -13,7 +13,9 @@ Since the main functionalities were working in my project adding nonsense was th
 ### The fourth prototype | Test 4
 In the picture underneath you can see my second prototype that I used during the test.
 
-<img width="800px" src="https://github.com/Kboere/HCD-2324/assets/112857604/4091ec95-fe48-46cc-af7c-d9ef3ab19d0c" /><br>
+
+
+<img width="800px" src="https://github.com/Kboere/HCD-2324/assets/112857604/e0e3fcae-3767-4c6e-9474-e26fc7eed8cd" /><br>
 What is different in V4:
 - Adding a "plop" sound when selecting text
 - Refined some code
