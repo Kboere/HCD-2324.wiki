@@ -15,6 +15,59 @@ In the picture underneath you can see my first prototype that I used during the 
 
 <img width="800px" src="https://github.com/Kboere/HCD-2324/assets/112857604/9f5c0a81-6d6f-41be-8402-198dd078c2f7" />
 
+```JS
+const selectedPoints = [];
+const body = document.body;
+const selectButton = document.getElementById("selectButton");
+
+// Function to handle word selection
+function handleWordSelection(event) {
+  const range = document.caretRangeFromPoint(event.clientX, event.clientY);
+  const clickedPoint = range.cloneRange();
+  clickedPoint.collapse(true);
+
+  const firstClickIndicator = body.querySelector(".first-click-indicator");
+
+  if (selectedPoints.length < 2) {
+    selectedPoints.push(clickedPoint);
+
+    // If the indicator node doesn't exist, create and insert it
+    if (!firstClickIndicator) {
+        const newIndicator = document.createElement("span");
+        newIndicator.classList.add("first-click-indicator");
+        clickedPoint.insertNode(newIndicator);
+      }
+  }
+
+  if (selectedPoints.length === 2) {
+    // Remove the indicator node if it exists
+    if (firstClickIndicator) {
+        firstClickIndicator.remove();
+    }
+
+    // Create a range that spans the two selected points
+    const selectionRange = document.createRange();
+    selectionRange.setStart(selectedPoints[0].startContainer, selectedPoints[0].startOffset);
+    selectionRange.setEnd(selectedPoints[1].startContainer, selectedPoints[1].startOffset);
+
+    // Log the selected text to the console
+    const selectedText = selectionRange.toString();
+    console.log("Selected Text:", selectedText);
+
+    // Call the function to copy the selected text
+    copyToClipboard(selectedText);
+
+    // Highlight the selection
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(selectionRange);
+
+    // Reset selection
+    selectedPoints.length = 0;
+  }
+}
+```
+
 ### **Things I have learned this week:**
 - Asking as many as questions as needed helps you to get in the right direction
 - Thinking of thins what could doens't need to work for someone who has a disibillity
