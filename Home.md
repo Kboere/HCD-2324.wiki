@@ -1,28 +1,11 @@
 # 👾 HCD | Exclusive design/app 👾
 During the subject "Human Centered Design" (HCD) we are making a exclusive design/app voor a person who is disabled. This person could be blind, deaf or have 1 or multiple physical impairments. So our task is to solve a problem for this person that he/she encounters every day in work or private life.
 
-
-## 🎯 Features
-Features for this app for Nicolette 
-
-| Features | 
-| ----------- | 
-| Copy and Paste functionalty | 
-| Drag and Drop functionality |
-| Sound effects |
-| Visual effects |
-| Copy to WhatsApp |
-| Edit and copy pasted text |
-
-Study situation
-Ignore conventions
-Prioritise identity
-Add nonsense
-## Exclusive design Principles
+## 🎯 Exclusive Design Principles
 
 | Design principles | How did I do this? | 
 | ----------- | ----------- | 
-| **Study situation** | uitleg hier | 
-| **Ignore conventions** | uitleg hier | 
-| **Prioritise identity** | uitleg hier | 
-| **Add nonsense** | uitleg hier | 
+| **Study situation** | Nicolette Besemer, who lives in Amsterdam and is a volunteer at Clientenbelang Amsterdam, has a physical impairment and therefore has difficulty using her laptop in daily life. For this she uses a drawing tablet with a pen that guides her through websites (or sometimes not). The task for us is to solve the "copy and paste" problem and all other problems that come along during the tests we are doing. This is not so easy with one hand that no longer has feeling, a pen that is not always accurate and the positioning of the pen or tablet is difficult to determine. Also During the test we have seen that scrolling though pages isn't really working for her. | 
+| **Ignore conventions** | As Vasilis said during his explanation on this principle, the current conventions are designed by, and thus for, designers. Not all these conventions work for non-designers. So let's look at this example: `Selecting a simple text from a paragraph`. In the  inclusively made convention people without a disability, we can just click > drag to position > and let the mouse go. For Nicolette who uses a pen and a drawing tablet (who has learned to do it her own way) is only able to click and not drag, so the standard way wont work for her. In week 2 I will explain how i have solved this problem | 
+| **Prioritise identity** | This principle is maybe what it is all about. Having studied the situation and knowing which problems Nicolette faces when using the internet, could lay-out a roadmap on where to start fixing conventions. In the tests we have done with her she had lots of feedback we could put back into our projects. in essence, we had her say how she wanted it to work and we work on making the functionality and giving the look and feel. !n Week 2 & 3 my project started to get a visual look thanks to feedback I got from Nicolette | 
+| **Add nonsense** | It's not necessarily What it says, but more about enhancing the project with creative (maybe even crazy) ideas that could help get a concept to higher level. In the last week I started adding nonsense, I used sound, added visual feedback. Maybe not in an extreme way but it helps the concept I think | 
