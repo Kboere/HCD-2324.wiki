@@ -1,5 +1,5 @@
 # 🗓️ Week 2 
-In the first week of this project we had a short period of making our first concept. because on Thursday Nicolette would come over and test our first concepts. As a group we sat together and made a document with all of our questions we had for nicolette. This way, we could gather as much as [information](https://docs.google.com/document/d/1HJHWkRh5vONlzDRUyV5MQtVIaXLOupRfMRwPi7NRBnY/edit?usp=sharing) needed for starting with our project.
+Hier nog uitleg
 
 ## ⚙️ Week planning
 |Which Day | What did I do?|
@@ -9,7 +9,7 @@ In the first week of this project we had a short period of making our first conc
 |Tuesday 12/04 | <ul><li>Getting feedback from Vasilis</li><li>Drag and drop functionality</li></ul> |
 
 ## ✅ What worked and what did not?
-During this first week, thinking about what to ask to Nicolette helped all of us I think. We could ask her anything and got an idea of what she could and could not do. What did not help was that she forgot her drawing tablet and laptop, so we had to test it on our devices which did work a little different then hers.
+Hier ook nog uitleg
 
 ### The second prototype | Test 2
 In the picture underneath you can see my second prototype that I used during the test.
@@ -20,6 +20,8 @@ In the picture underneath you can see my second prototype that I used during the
 ```JS
 test
 ```
+
+Nog meer uitleg van code
 
 ### **Things I have learned this week:**
 - Visualising the design helps prioritising which function to build and test
