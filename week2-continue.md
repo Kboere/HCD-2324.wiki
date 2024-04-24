@@ -18,7 +18,7 @@ In the picture underneath you can see my second prototype that I used during the
 
 <img width="800px" src="https://github.com/Kboere/HCD-2324/assets/112857604/4091ec95-fe48-46cc-af7c-d9ef3ab19d0c" /><br>
 **Explanation of picture:**
-So the biggest **visual** difference is that I have added a lot more CSS and gave everything a "Trello" like feel. In Trello you can add task, move task to different groups and edit tekst. I thought that this was the best way to showcase the functionalities I wanted to make for Nicolette.
+So the biggest **visual** difference is that I have added a lot more CSS and gave everything a "Trello" like feel. In Trello you can add task, move task to different groups and edit tekst. I thought that this was the best way to showcase the functionalities I wanted to make for Nicolette. The problems I had with copying and pasting are now fixed but selecting text was a problem. Since that there are multiple `<p>` tags you should be able to select a sentence from one paragraph into another. And in my previous version I had made every word as a `<span>` element which was the easy way, but not realistic in other website and that problem is now fixed.
 
 In this test I added:
 - Lots more CSS
